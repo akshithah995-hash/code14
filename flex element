@@ -1,0 +1,69 @@
+<div class="main-container d-flex flex-column align-items-center">
+  <div class="profile-card">
+    <div class="header-section d-flex">
+      <a href="https://google.com" target="_blank">
+        <img src="https://d1tgh8fmlzexmh.cloudfront.net/nxtwave-static-websites/jenny-profile-img.png" alt="Jenny" class="profile-img">
+      </a>
+      
+      <div class="header-text">
+        <h1 class="name">Jenny</h1>
+        <p class="title">Software Developer</p>
+        <p class="company">Working at <a href="https://google.com" target="_blank" class="google-link">Google</a></p>
+      </div>
+    </div>
+
+    <hr />
+
+    <div class="bio-section">
+      <p>
+        Jenny (born June 10, 1972), is a software developer born in New York.<br />
+        She attained an M.S. from Stanford University in materials science and engineering.
+      </p>
+      <p>
+        She worked in engineering and product management at Applied Materials and in 
+        management consulting at McKinsey & Company and joined Vincet in 2020.
+      </p>
+    </div>
+    
+    <img src="https://d1tgh8fmlzexmh.cloudfront.net/nxtwave-static-websites/vincet-logo-img.png" class="logo-img" alt="logo">
+  </div>
+</div>
+
+
+/* Requirement: CSS property height and value 100vh */
+.main-container {
+  height: 100vh;
+  background-color: #f0f2f5;
+  padding: 20px;
+}
+
+.profile-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 500px;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 16px;
+  margin-right: 20px;
+}
+
+.name {
+  color: #323f4b;
+  font-family: "Roboto";
+  font-weight: bold;
+}
+
+.google-link {
+  color: #4285F4;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.logo-img {
+  width: 100px;
+  margin-top: 10px;
+}
